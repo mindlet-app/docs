@@ -1,57 +1,34 @@
 ---
-title: Mindlet - Documentation Technique
-description: Documentation technique complète du projet Mindlet - Application d'apprentissage intelligent et collaboratif
+title: My Docs
+description: Your documentation site built with Starlight.
 template: splash
 hero:
-  tagline: Rapport de projet Master 2 Informatique - Parcours Développement Full Stack - Università di Corsica Pasquale Paoli
-  image:
-    file: ../../assets/logo.png
+  tagline: A documentation template powered by Astro Starlight.
   actions:
-    - text: Découvrir le projet
-      link: /introduction/presentation/
+    - text: Get Started
+      link: /guides/introduction/
       icon: right-arrow
-    - text: Architecture technique
-      link: /architecture/overview/
+    - text: Reference
+      link: /reference/example/
       icon: document
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## 🎓 Projet Universitaire
-
-Cette documentation constitue le **rapport technique complet** du projet Mindlet, développé dans le cadre du **Master 2 Informatique - Parcours Développement Full Stack** à l'Université de Corse.
+## Next Steps
 
 <CardGrid stagger>
-	<Card title="Présentation du projet" icon="star">
-		Découvrez Mindlet, l'application d'apprentissage intelligent qui transforme vos contenus en outils pédagogiques interactifs grâce à l'IA.
+	<Card title="Write your docs" icon="pencil">
+		Edit `src/content/docs/index.mdx` to customize this page.
 	</Card>
-	<Card title="Architecture technique" icon="setting">
-		Une architecture hybride moderne combinant React Native, Laravel, et des services cloud Kubernetes pour une scalabilité optimale.
+	<Card title="Add content" icon="add-document">
+		Add new pages to `src/content/docs/` and link them in `astro.config.mjs`.
 	</Card>
-	<Card title="Intelligence Artificielle" icon="rocket">
-		Mistral, LangGraph et des modèles open-source pour la génération de contenu pédagogique personnalisé.
+	<Card title="Configure your site" icon="setting">
+		Edit `astro.config.mjs` to update your site title, sidebar, and more.
 	</Card>
-	<Card title="Équipe & Méthodologie" icon="add-document">
-		Organisation agile, gestion de projet avec GitHub Projects, et collaboration efficace au sein d'une équipe pluridisciplinaire.
+	<Card title="Deploy" icon="rocket">
+		Ready to deploy? Check the [Starlight docs](https://starlight.astro.build/getting-started/#deploying-your-site).
 	</Card>
 </CardGrid>
-
-## 📅 Chronologie du projet
-
-| Période | Étape clé |
-|---------|-----------|
-| **Septembre 2025** | Prototype initial développé durant le M1 |
-| **Octobre-Novembre 2025** | Migration vers architecture hybride cloud |
-| **Novembre 2025** | Lauréats nationaux du concours PEPITE France 🏆 |
-| **Décembre 2025** | Lancement beta et retours utilisateurs |
-| **Janvier 2026** | Pivot vers le marché B2B |
-
-## 🔗 Liens utiles
-
-- **Site web** : [www.mindlet.app](https://www.mindlet.app)
-- **GitHub** : [github.com/mindlet-app](https://github.com/mindlet-app)
-
----
-
-*Auteurs : Mehdi Ghoulam & Anthony Menghi - Janvier 2026*

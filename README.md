@@ -1,80 +1,59 @@
-# Mindlet — Documentation technique
+# Documentation Template
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
-Documentation technique complète du projet Mindlet (rapport de Master Informatique — Parcours Développement Full Stack).
+A documentation template built with [Astro Starlight](https://starlight.astro.build), ready to deploy on Cloudflare Pages.
 
-## ✅ Contenu ajouté
+## Features
 
-- Page d’accueil (splash) et structure Starlight personnalisée
-- Sections : Introduction, Architecture, Projet, Annexes
-- Pages détaillées : backend, frontend, IA, sécurité/RGPD, tests, performances, SEO
-- Intégration des schémas et captures d’écran
+- Astro Starlight documentation framework
+- Mermaid diagram support
+- Image zoom plugin
+- Cloudflare Pages deployment
+- Bun package manager
 
-## 📚 Plan de documentation
+## Getting Started
 
-### Introduction
-- Présentation de Mindlet
-- Notre histoire
+```bash
+# Install dependencies
+bun install
 
-### Architecture
-- Vue d’ensemble (n-tiers + cloud)
-- Backend (Laravel)
-- Frontend (React Native)
-- Service IA (LangChain / LangGraph)
+# Start dev server
+bun dev
 
-### Projet
-- Équipe & organisation
-- Sécurité & RGPD
-- Tests & qualité
-- Performances & scalabilité
+# Build for production
+bun build
 
-### Annexes
-- État de l’art (technos & alternatives)
-- Difficultés & retours d’expérience
-- SEO & site web (Astro)
+# Preview production build
+bun preview
+```
 
-## 🗂️ Structure du projet
+## Project Structure
 
 ```
 .
 ├── public/
 ├── src/
-│   ├── assets/
-│   │   ├── app-screenshots/
-│   │   └── elements/
+│   ├── assets/          # Images and other assets
 │   ├── content/
-│   │   └── docs/
-│   │       ├── index.mdx
-│   │       ├── introduction/
-│   │       ├── architecture/
-│   │       ├── projet/
-│   │       └── annexes/
+│   │   └── docs/        # Documentation pages (.md / .mdx)
 │   └── content.config.ts
-├── astro.config.mjs
+├── astro.config.mjs     # Starlight & Astro configuration
 ├── package.json
 └── tsconfig.json
 ```
 
-## 🧭 Points d’entrée utiles
+## Commands
 
-- Page d’accueil : [src/content/docs/index.mdx](src/content/docs/index.mdx)
-- Sidebar Starlight : [astro.config.mjs](astro.config.mjs)
-- Assets & diagrammes : [src/assets](src/assets)
+| Command         | Action                                      |
+| :-------------- | :------------------------------------------ |
+| `bun install`   | Install dependencies                        |
+| `bun dev`       | Start local dev server (`localhost:4321`)    |
+| `bun build`     | Production build to `./dist/`               |
+| `bun preview`   | Preview the build                           |
+| `bun astro ...` | Astro CLI commands (`astro add`, `astro check`) |
 
-## 🧞 Commandes
+## Links
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installe les dépendances                         |
-| `bun dev`                 | Démarre le serveur en local (`localhost:4321`)   |
-| `bun build`               | Build de production dans `./dist/`               |
-| `bun preview`             | Prévisualise le build                            |
-| `bun astro ...`           | Commandes Astro (`astro add`, `astro check`)     |
-| `bun astro -- --help`     | Aide CLI Astro                                   |
-
-## 🔗 Liens
-
-- Site web : https://mindlet.app
-- Starlight : https://starlight.astro.build
-- Astro : https://docs.astro.build
+- [Starlight docs](https://starlight.astro.build)
+- [Astro docs](https://docs.astro.build)

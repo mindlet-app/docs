@@ -13,69 +13,26 @@ export default defineConfig({
       autoTheme: true,
     }),
     starlight({
-      title: "Mindlet - Documentation",
-      logo: {
-        src: "./src/assets/logo.png",
-      },
+      title: "My Docs",
       social: [
         {
           icon: "github",
           label: "GitHub",
-          href: "https://github.com/mindlet-app",
+          href: "https://github.com/your-org/your-repo",
         },
-        { icon: "rocket", label: "Site web", href: "https://www.mindlet.app" },
       ],
       sidebar: [
         {
-          label: "📖 Introduction",
+          label: "Guides",
           items: [
-            {
-              label: "Présentation de Mindlet",
-              slug: "introduction/presentation",
-            },
-            { label: "Notre histoire", slug: "introduction/histoire" },
+            { label: "Introduction", slug: "guides/introduction" },
+            { label: "Example Guide", slug: "guides/example" },
           ],
         },
         {
-          label: "🏗️ Architecture",
+          label: "Reference",
           items: [
-            { label: "Vue d'ensemble", slug: "architecture/overview" },
-            { label: "Backend - API Laravel", slug: "architecture/backend" },
-            { label: "Frontend - React Native", slug: "architecture/frontend" },
-            { label: "Service IA", slug: "architecture/service-ia" },
-            {
-              label: "Pipelines de traitement",
-              slug: "architecture/pipelines-traitement",
-            },
-            {
-              label: "Graphes LangGraph",
-              slug: "architecture/graphes-langgraph",
-            },
-            {
-              label: "Génération de cartes",
-              slug: "architecture/generation-cartes",
-            },
-          ],
-        },
-        {
-          label: "📋 Projet",
-          items: [
-            { label: "Cahier des charges", slug: "projet/cahier-des-charges" },
-            { label: "Équipe et organisation", slug: "projet/equipe" },
-            { label: "Sécurité et RGPD", slug: "projet/securite" },
-            { label: "Tests et qualité", slug: "projet/tests" },
-            {
-              label: "Performances et scalabilité",
-              slug: "projet/performances",
-            },
-          ],
-        },
-        {
-          label: "📚 Annexes",
-          items: [
-            { label: "État de l'art", slug: "annexes/etat-art" },
-            { label: "Difficultés et retours", slug: "annexes/difficultes" },
-            { label: "SEO et site web", slug: "annexes/seo" },
+            { label: "Example Reference", slug: "reference/example" },
           ],
         },
       ],
